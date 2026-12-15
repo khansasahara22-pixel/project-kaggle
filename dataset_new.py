@@ -281,7 +281,6 @@ import os
 try:
     import pypdf
 except ImportError:
-    !pip install -q pypdf
     import pypdf
 
 # Membaca dokumen PDF yang diunggah oleh user
