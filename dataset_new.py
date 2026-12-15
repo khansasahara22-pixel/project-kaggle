@@ -15,7 +15,6 @@ Sel berikut akan menghubungkan Google Colab ke Google Drive Anda dan membaca fil
 import pandas as pd
 
 # Menghubungkan ke Google Drive
-drive.mount('/content/drive')
 
 # Menentukan path file dataset
 file_path = '/content/drive/MyDrive/dataset baru/StudentPerformanceFactors.csv'
