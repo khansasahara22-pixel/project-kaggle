@@ -29,6 +29,7 @@ except Exception as e:
 
 # Menampilkan daftar kolom dan tipe datanya
 print("Daftar Kolom di Dataset:")
+df = pd.read_csv("StudentPerformanceFactors.csv")
 df.info()
 
 # Menentukan target/label potensial (biasanya Exam_Score)
