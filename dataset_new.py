@@ -85,7 +85,7 @@ missing_df = pd.DataFrame({
 })
 
 # Menampilkan kolom yang memiliki missing value saja
-st.dataframe(missing_df[missing_df['Jumlah Missing Value'] > 0])
+#st.dataframe(missing_df[missing_df['Jumlah Missing Value'] > 0])
 
 import matplotlib.pyplot as plt
 import seaborn as sns
