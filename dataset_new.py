@@ -11,7 +11,7 @@ Original file is located at
 Sel berikut akan menghubungkan Google Colab ke Google Drive Anda dan membaca file CSV menggunakan pustaka `pandas`.
 """
 
-from google.colab import drive
+
 import pandas as pd
 
 # Menghubungkan ke Google Drive
