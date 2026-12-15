@@ -236,7 +236,7 @@ X_test_scaled[numerical_cols] = scaler.transform(X_test_encoded[numerical_cols])
 print("Proses Encoding dan Robust Scaling selesai!")
 print(f"Dimensi X_train_scaled: {X_train_scaled.shape}")
 print(f"Dimensi X_test_scaled: {X_test_scaled.shape}")
-st.dataframe(X_train_scaled.head())
+
 
 """### Analisis dan Deteksi Jumlah Outlier
 
