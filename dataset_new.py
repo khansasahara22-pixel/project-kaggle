@@ -533,7 +533,6 @@ try:
     import pypdf
 except ImportError:
     print("Memasang pustaka pypdf...")
-    !pip install -q pypdf
     import pypdf
 
 pdf_path_5 = '/content/crispDM-Proses1_2_3_4_5_fix.pdf'
@@ -852,7 +851,6 @@ import os
 try:
     import pypdf
 except ImportError:
-    !pip install -q pypdf
     import pypdf
 
 pdf_path_6 = '/content/crispDM-Proses1_2_3_4_5_6fix.pdf'
